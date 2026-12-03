@@ -94,4 +94,5 @@
 
 ## ⭐ Star 历史
 
+| [無忧AI](https://www.wuyouai.online/)<br><sub>www.wuyouai.online<br>暂无第三方估算数据（新收录）</sub> | • 无订阅制，1 CNY = 1 USD 额度，1 元起充，按量扣费<br>• Claude 分组倍率 0.09x–2.3x，模型广场公开可查<br>• 支持支付宝/微信充值 | • Sub2API 架构，标准 Anthropic/OpenAI 双接口，换 base_url 即零成本迁移<br>• Claude 6 分组（含 CCmax 0 注入全思维链、Kiro 抄底）+ Codex/GPT 8 分组<br>• 模型广场与实时监控面板全公开，支持 /.well-known/ai-transit.json 标准快照核验<br>• 另覆盖 Gemini/Grok/DeepSeek/Kimi/智谱官Key（GLM 一手货源） | `倍率透明` `多分组` `监控公开` `国内直连` |
 [![Star History Chart](https://api.star-history.com/svg?repos=peter123023/awesome-claude-api&type=Date)](https://star-history.com/#peter123023/awesome-claude-api&Date)
