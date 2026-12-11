@@ -65,6 +65,7 @@
 | [CCTest](https://cctest.ai/zh)<br><sub>cctest.ai/zh<br>月访问量: 32.2K (2026-10) → 20.5K (2026-11) ▼跌 36.2%</sub> | 业界专业的Claude API检测平台，可检测模型真实性和Token消费合理性，被数十家头部中转服务商信赖 | • 黑盒检测模式，不会存储用户API Key，安全可靠<br>• 支持Claude Sonnet 4.6、Opus 4.6、Opus 4.7等主流版本<br>• 11轮专业测试，可检测Token使用倍率是否异常、消费是否合理<br>• 测试成本透明，单次检测预计消耗约$0.3 |
 | [Ofox模型验真](https://ofox.ai/verify/)<br><sub>ofox.ai/verify<br>月访问量: 239.7K (2026-10) → 168.0K (2026-11) ▼跌 29.9%</sub> | Ofox旗下模型验真工具，输入API接口15秒验证中转站模型是否真实 | • 研究显示45.83%的中转站存在模型替换<br>• 输入API接口，15秒验明模型真身<br>• 由OfoxAI团队提供，香港直连线路 |
 | [LLM大模型照妖镜](https://llmtest.cn/)<br><sub>llmtest.cn<br>月访问量: 2.3K (2026-10) → 3.4K (2026-11) ▲涨 47.2%</sub> | 从多个技术维度一键检测API中转站的Claude Opus/Sonnet/GPT/Gemini等高级模型是否真实，拒绝套壳骗局 | • 基于GitHub开源项目创建，纯前端处理逻辑<br>• 零日志隐私承诺，API Key测完即焚，服务器不留存<br>• 多维交叉验证：返回协议、响应结构、知识问答、身份一致性、思维链痕迹、签名指纹<br>• 真实率评分：80%+高可信 / 50-79%存疑 / 50%以下高风险<br>• 国内可直连，无需科学上网 |
+| [TokenAPIX](https://tokenapix.com/)<br><sub>tokenapix.com<br>新上线 · 定价接口免登录可查</sub> | • 按量付费，无强制订阅，人民币计价<br>• 支付宝扫码充值，最低 ¥1 起，8 档充值优惠（最高 9% 折扣）<br>• 模型价格公开可查：`GET /api/pricing` 免登录返回全部 108 款在售模型与实时单价<br>• 缓存读取单独计价（比输入价低一个数量级）<br>• 订阅套餐另售：日卡 ¥5 起 / 周卡 / 月卡 3 档 | • 统一 OpenAI 兼容接口，改 `base_url` 即可接入 Cursor / Claude Code / Cline / Cherry Studio / Chatbox 等<br>• 同时兼容 OpenAI / Claude / Gemini 三种协议格式<br>• 余额硬闸：余额不足直接拒绝，不会先扣费后爆负<br>• 快速接入文档覆盖 20+ 客户端，含可直接复制的 curl / Python 示例<br>• 状态页公开：https://tokenapix.com/status/ | `人民币计价` `支付宝即时到账` `定价公开可查` `三协议兼容` `余额硬闸` |
 
 ## 🤝 贡献指南 <a id="contributing"></a>
 
